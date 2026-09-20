@@ -40,9 +40,7 @@ button { border: 0; }
 .site-nav.nav-scrolled { height: 72px; color: var(--ink); background: rgba(245,245,241,.92); backdrop-filter: blur(16px); box-shadow: 0 1px 0 rgba(16,28,44,.1); }
 .nav-inner { height: 100%; width: min(1240px, calc(100% - 48px)); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: -.055em; }
-.brand-wordmark { color: inherit; }
 .brand-wordmark span { color: var(--coral); }
-.swiftedge-logo-image { width: 28px; height: 28px; object-fit: cover; object-position: center; border-radius: 4px; box-shadow: 0 0 18px rgba(0, 174, 255, .22); }
 .brand-mark { width: 23px; height: 23px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; align-items: end; }
 .brand-mark span { display: block; border-radius: 2px; background: var(--coral); }
 .brand-mark span:nth-child(1) { height: 48%; opacity: .68; }
