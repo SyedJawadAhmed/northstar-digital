@@ -321,3 +321,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* Process: a small, tidy shadow on the step being pointed at */
 .process-number { transition: background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease; }
 .process-step:hover .process-number { transform: translateY(-4px); box-shadow: 0 12px 20px rgba(16,28,44,.3); }
+/* Phones: the dashboard takes its own height so it no longer covers the hero note */
+@media (max-width: 760px) { .hero-visual { height: auto; margin-top: 18px; padding: 12px 0 18px; } .dashboard-window { zoom: .8; width: 100%; transform: rotate(2deg); } }
+/* Sit above the Netlify badge (64px tall, bottom right) */
+.whatsapp-float { bottom: 80px; }
