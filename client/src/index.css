@@ -325,3 +325,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 760px) { .hero-visual { height: auto; margin-top: 18px; padding: 12px 0 18px; } .dashboard-window { zoom: .8; width: 100%; transform: rotate(2deg); } }
 /* Sit above the Netlify badge (64px tall, bottom right) */
 .whatsapp-float { bottom: 80px; }
+/* Laptops: let the hero grow with its text so the moving bar never covers the hero note */
+@media (min-width: 761px) { .hero-section { height: auto; min-height: max(760px, min(100vh, 900px)); padding-bottom: 40px; } }
+/* Short laptop screens: fit the headline, buttons and note above the moving bar */
+@media (min-width: 761px) and (max-height: 820px) { .hero-section { height: auto; min-height: max(600px, calc(100vh - 57px)); padding-bottom: 20px; } .hero-content { padding-top: 8px; } .hero-copy { padding-bottom: 0; } .hero-copy h1 { font-size: clamp(46px, 9.6vh, 76px); margin: 14px 0 18px; } .hero-lead { font-size: 16px; } .hero-actions { margin-top: 22px; } .hero-note { margin-top: 16px; } .hero-visual { height: auto; } .dashboard-window { zoom: .8; } }
