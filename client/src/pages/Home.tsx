@@ -1,7 +1,7 @@
 import ServiceArt from "./ServiceArt";
 import { FormEvent, MouseEvent, useEffect, useRef, useState } from "react";
 
-const EMAIL = "ahmedsayedjawad50@gmail.com";
+const EMAIL = "ahmedsyedjawad50@gmail.com";
 const PHONE_LABEL = "+92 336 7120777";
 const PHONE = "923367120777";
 import {
